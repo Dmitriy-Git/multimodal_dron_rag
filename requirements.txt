@@ -1,0 +1,16 @@
+python-dotenv
+requests
+beautifulsoup4
+openai==1.40.2
+httpx<0.28
+gpt2giga
+deeplake==3.9.18
+llama-index==0.10.64
+llama-index-vector-stores-deeplake==0.1.6
+llama-index-llms-openai==0.1.29
+sentence-transformers==3.0.1
+scikit-learn
+pillow
+pandas
+numpy<2.0
+torch
